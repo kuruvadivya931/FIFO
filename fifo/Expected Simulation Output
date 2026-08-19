@@ -1,0 +1,9 @@
+WRITE: Data = a1 | Full = 0 | Empty = 0
+WRITE: Data = b2 | Full = 0 | Empty = 0
+WRITE: Data = c3 | Full = 0 | Empty = 0
+WRITE: Data = d4 | Full = 1 | Empty = 0
+
+READ : Data = a1 | Full = 0 | Empty = 0
+READ : Data = b2 | Full = 0 | Empty = 0
+READ : Data = c3 | Full = 0 | Empty = 0
+READ : Data = d4 | Full = 0 | Empty = 1
